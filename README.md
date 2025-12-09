@@ -1,6 +1,6 @@
 ## Hi there 👋 
 
-For work, I build CRM tools that empower sales teams across five countries, helping streamline customer engagement and drive performance.<br><br>Over the past decade, I’ve worked with C#, TypeScript, and Go across diverse domains - from Fintech and content platforms to event management and sales systems.<br><br>Lately, I’ve been finding my way around Rust, exploring its potential in blockchain development.
+For work, I build CRM tools that empower sales teams across five countries, helping streamline customer engagement and drive performance.<br><br>Over the past decade, I’ve worked with C#, TypeScript, and Go across diverse domains - from Fintech and content platforms to event management and sales systems.<br><br>Lately, I’ve been finding my way around Rust, exploring its potential in ML infrastructure and blockchain development so far.
 
 # Tools:
 <p>
